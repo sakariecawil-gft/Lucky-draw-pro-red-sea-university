@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Red Sea University | Lucky Draw</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- UNIVERSITY HEADER -->
+        <header class="topbar">
+
+            <div class="university-brand">
+
+                <img
+                    src="rsu-logo.png"
+                    alt="Red Sea University Logo"
+                    class="university-logo"
+                >
+
+                <div class="brand-copy">
+
+                    <p class="eyebrow">
+                        RED SEA UNIVERSITY GRADUATION
+                    </p>
+
+                    <h1>
+                        LUCKY DRAW <span>PRO</span>
+                    </h1>
+
+                    <p class="brand-subtitle">
+                        GRADUATION CEREMONY
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="live-pill">
+                <span></span>
+                CEREMONY EVENT
+            </div>
+
+        </header>
+
+
+        <!-- MAIN DRAW STAGE -->
+        <section class="stage">
+
+            <div class="stage-heading">
+
+                <p class="stage-label" id="stageLabel">
+                    WELCOME
+                </p>
+
+                <h2 id="stageTitle">
+                    LUCKY DRAW
+                </h2>
+
+            </div>
+
+
+            <!-- SPINNING CLOCK -->
+            <div class="draw-display" id="drawDisplay">
+
+                <div class="orbit orbit-one"></div>
+
+                <div class="orbit orbit-two"></div>
+
+                <div class="tick-ring"></div>
+
+                <div class="pointer"></div>
+
+
+                <!-- COUNTDOWN INSIDE CLOCK -->
+                <div
+                    class="countdown-track"
+                    id="countdownTrack"
+                    hidden
+                >
+
+                    <span id="countdownNumber">3</span>
+
+                </div>
+
+
+                <!-- NUMBER DISPLAY -->
+                <div class="display-core">
+
+                    <div
+                        class="display-value"
+                        id="displayValue"
+                    >
+                        ---
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- WINNER RESULT -->
+            <div class="winner-banner" id="winnerBanner" hidden>
+
+                <div class="winner-star">★</div>
+
+                <div>
+
+                    <h2>CONGRATULATIONS!</h2>
+
+                    <p class="winner-caption">
+                        WINNING NUMBER
+                    </p>
+
+                    <div
+                        class="winner-number"
+                        id="winnerNumber"
+                    >
+                        ---
+                    </div>
+
+                </div>
+
+                <div class="winner-star">★</div>
+
+            </div>
+
+
+            <!-- BUTTONS -->
+            <div class="controls">
+
+                <button
+                    class="primary-button"
+                    id="startButton"
+                >
+                    ▶ START DRAW
+                </button>
+
+                <button
+                    class="utility-button"
+                    id="fullscreenButton"
+                >
+                    ⛶ FULL SCREEN
+                </button>
+
+                <button
+                    class="utility-button"
+                    id="resetButton"
+                >
+                    ↻ RESET SESSION
+                </button>
+
+            </div>
+
+
+            <p class="status-line" id="statusLine">
+                Welcome to Red Sea University Graduation.
+            </p>
+
+        </section>
+
+
+        <!-- RESULTS HISTORY -->
+        <section class="history-panel">
+
+            <div class="history-heading">
+
+                <div>
+
+                    <p class="history-label">
+                        SESSION RECORD
+                    </p>
+
+                    <h2>Results History</h2>
+
+                </div>
+
+                <div class="history-count">
+
+                    <strong id="historyCount">0</strong>
+
+                    <span>DRAWS</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="history-list" id="historyList">
+
+                <p class="empty-history">
+                    No winners have been selected yet.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <span>RED SEA UNIVERSITY</span>
+
+            <span>GRADUATION CEREMONY</span>
+
+            <span>Sakarie awil jama</span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
